@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: '大人のドラクエ手帖',
+    url: new URL('/', Astro.site).href,
+    inLanguage: 'ja',
+    description: '昭和にドラクエを遊んだ大人が、いま何を買って何から遊ぶかを決めるための非公式ガイド',
+  },
+];
+---
+
+<BaseLayout title="大人のドラクエ手帖" description="昭和にドラクエを遊んだ大人が、いま何を買って何から遊ぶかを決めるための非公式ガイド" jsonLd={jsonLd}>
+  <h1>ドラクエ40周年を、大人の買い直しガイドで追う</h1>
+  <p>このサイトは、ファミコン時代にドラゴンクエストを遊んだ世代が、シリーズ40周年と『ドラゴンクエストVII Reimagined』をきっかけに復帰するための非公式ガイドです。機種の対応表、リメイク版の違い、買う順番を、公式発表に基づいて整理します。</p>
+  <p>感想や思い出の語りではなく、仕様・価格・発売日の比較表を中心に構成します。価格と日付は各記事の確認日時点の公式情報です。</p>
+  <p>本サイトは非公式ファンサイトであり、権利者とは関係ありません。</p>
+
+  <h2>4つの柱</h2>
+  <ul>
+    <li><strong>VII Reimagined購入ガイド</strong>：オリジナル版との違い、機種別の比較、予約先を扱う柱</li>
+    <li><strong>復帰ガイド</strong>：現行機で遊べる作品の一覧と、遊ぶ順番を扱う集客の中心</li>
+    <li><strong>年表と40周年</strong>：シリーズ年表と記念グッズ・イベントのカレンダー</li>
+    <li><strong>音楽と書籍</strong>：サントラ、ガイドブック、設定資料集など単価の高い出口につなぐ柱</li>
+  </ul>
+
+  <h2>新しい記事</h2>
+  {
+    articles.length === 0 ? (
+      <p>記事は準備中です。</p>
+    ) : (
+      <ul class="card-list">
+        {articles.map((a) => (
+          <li class="card">
+            <span class="pillar-badge">{a.data.pillar}</span>
+            <a href={`/articles/${a.id}/`}>{a.data.title}</a>
+            <p>{a.data.description}</p>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</BaseLayout>
