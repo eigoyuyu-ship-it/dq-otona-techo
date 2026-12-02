@@ -1,5 +1,6 @@
 ---
 title: "ドラクエ40周年 記念グッズ・CD・書籍の発売カレンダーの追い方"
+image: "/images/40th-goods-calendar.png"
 description: "シリーズ40周年に向けた記念グッズ・CD・書籍は発売元が分かれます。公式発表を分野別に追う方法を整理しました。"
 pillar: "年表と40周年"
 pubDate: 2026-12-03

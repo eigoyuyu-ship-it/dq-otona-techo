@@ -1,5 +1,6 @@
 ---
 title: "ドラクエVII Reimaginedはどの機種で買う？｜機種別の価格・仕様の比較の見方"
+image: "/images/dq7-which-console.png"
 description: "複数機種で発売される『ドラゴンクエストVII Reimagined』について、機種選びで確認すべき価格・仕様・セーブデータ等の項目を整理しました。"
 pillar: "VII Reimagined購入ガイド"
 pubDate: 2026-12-03

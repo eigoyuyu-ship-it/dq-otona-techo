@@ -1,5 +1,6 @@
 ---
 title: "ドラクエ本編I〜XIの遊べる機種一覧"
+image: "/images/playable-consoles-list.png"
 description: "ドラゴンクエスト本編I〜XIが、2026年12月時点でどの現行機で公式に遊べるかを調べるための確認方法と、一覧表の読み方を整理しました。"
 pillar: "復帰ガイド"
 pubDate: 2026-12-03

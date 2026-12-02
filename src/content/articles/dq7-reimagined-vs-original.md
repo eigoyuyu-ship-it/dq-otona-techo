@@ -1,5 +1,6 @@
 ---
 title: "ドラクエVII Reimaginedとオリジナル版の違い｜公式発表から比較表で整理"
+image: "/images/dq7-reimagined-vs-original.png"
 description: "2000年のオリジナル版『ドラゴンクエストVII』と、リメイク版『ドラゴンクエストVII Reimagined』の違いを、公式発表で確認できる範囲で比較表に整理しました。"
 pillar: "VII Reimagined購入ガイド"
 pubDate: 2026-12-03

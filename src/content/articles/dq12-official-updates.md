@@ -1,5 +1,6 @@
 ---
 title: "ドラクエXII 最新情報まとめ｜公式発表だけを時系列で追う"
+image: "/images/dq12-official-updates.png"
 description: "『ドラゴンクエストXII 選ばれし運命の炎』について、公式発表のあった情報だけを時系列で整理する枠組みと、続報の確認先をまとめました。"
 pillar: "年表と40周年"
 pubDate: 2026-12-03
