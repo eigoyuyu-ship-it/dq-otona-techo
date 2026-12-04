@@ -4,6 +4,7 @@ image: "/images/40th-goods-calendar.png"
 description: "シリーズ40周年に向けた記念グッズ・CD・書籍は発売元が分かれます。公式発表を分野別に追う方法を整理しました。"
 pillar: "年表と40周年"
 pubDate: 2026-12-03
+updatedDate: 2026-12-05
 checkedDate: 2026-12-03
 draft: false
 summary:
@@ -34,6 +35,14 @@ sources:
 | 書籍 | 出版社の公式書籍ページ |
 | 音楽 | レーベルの公式リリース情報 |
 | イベント | ドラクエ公式サイトの特設ページ |
+
+## グッズの履歴は台帳で追う
+
+発売カレンダーとは別に、くじと継続シリーズの履歴は台帳として整理しています。
+
+- [ドラクエ ふくびき所スペシャル 全エディション台帳](/articles/fukubiki-ledger/)
+- [メタリックモンスターズギャラリー 価格と再販の記録](/articles/goods-metallic-monsters/)
+- [メタリックアイテムズギャラリー 価格と再受注の記録](/articles/goods-metallic-items/)
 
 ## 確認の手順
 
