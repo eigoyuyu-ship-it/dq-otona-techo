@@ -33,7 +33,7 @@
 - [ドラクエ40周年 記念グッズ・CD・書籍の発売カレンダーの追い方](https://dq-otona-techo.pages.dev/articles/40th-goods-calendar/): シリーズ40周年に向けた記念グッズ・CD・書籍は発売元が分かれます。公式発表を分野別に追う方法を整理しました。
 - [ドラクエのサントラ・交響組曲の選び方｜収録作品で比べる比較表](https://dq-otona-techo.pages.dev/articles/soundtrack-guide/): すぎやまこういち作曲の交響組曲をはじめとするドラクエのサウンドトラックについて、収録作品と形態で選ぶ方法を整理しました。
 - [ドラクエ公式ガイドブック・設定資料集の探し方｜作品別に選ぶ手順](https://dq-otona-techo.pages.dev/articles/guidebooks-list/): ドラクエの公式ガイドブックと設定資料集について、作品別に探す手順と、版の違いで確認すべき点を整理しました。
-- [ドラクエXII 最新情報まとめ｜公式発表だけを時系列で追う](https://dq-otona-techo.pages.dev/articles/dq12-official-updates/): 『ドラゴンクエストXII 選ばれし運命の炎』について、公式発表のあった情報だけを時系列で整理する枠組みと、続報の確認先をまとめました。
+- [ドラクエXII 最新情報まとめ｜公式発表だけを時系列で追う](https://dq-otona-techo.pages.dev/articles/dq12-official-updates/): 『ドラゴンクエストXII 夢の彼方へ』について、公式発表のあった情報だけを時系列で整理する枠組みと、続報の確認先をまとめました。
 - [ドラクエ ふくびき所スペシャル 全エディション台帳｜2020〜2026年の景品・価格・販売店の変遷](https://dq-otona-techo.pages.dev/articles/fukubiki-ledger/): 公式くじ「ふくびき所スペシャル」の全10エディション（2020〜2026年）を景品・1回価格・販売チャネルつきで台帳化。価格は750円→800円→790円と動き、チャネルはローソン中心からファミリーマートへ移った。
 - [メタリックモンスターズギャラリー 価格と再販の記録](https://dq-otona-techo.pages.dev/articles/goods-metallic-monsters/): 金属フィギュアシリーズの価格・発売日と再販／追加生産の履歴。魔王級は各8,580円、2027年6月お届けの追加生産6商品が発表済み。
 - [メタリックアイテムズギャラリー 価格と再受注の記録](https://dq-otona-techo.pages.dev/articles/goods-metallic-items/): ロトの装備の金属フィギュア。40周年記念バージョン2種（6,600円／9,900円）と再受注（2027年4月10日再販）の記録。
